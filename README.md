@@ -26,15 +26,11 @@ the input validations.
  (id)------  NAME     
 2632010 | MD HABIB SHARKAR |Student 1
 ----—------FEATURES----------------------
-  Main Menu & Program Control
-
-- Global variables এবং function prototypes
-- main() function
-- displayBanner()
-- displayMenu()
-- do-while loop
-- switch-case দিয়ে menu control
-- Exit option
+  Member 1 – Main Menu & Interface
+Main Function
+Display Banner
+Display Menu
+Menu Choice Control
 -----------------END1-----------------------
 
   
