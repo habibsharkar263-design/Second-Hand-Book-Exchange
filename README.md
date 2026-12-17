@@ -33,22 +33,6 @@ Display Menu
 Menu Choice Control
 -----------------END1-----------------------
 
-  
-  2)
-(id)------- NAME
-2632016 | MUBTASIM BORHAN BONDHAN | Student 2
------------FEATURES-------------------- 
-Resale Price Calculation 
-
-
-- "computeResalePrice()" function
-- Resale Price Formula
-- Using Condition Factor
-- Applying floor value if the price becomes negative
-- Testing the formula
-- Main responsibility: Calculating the Resale Price accurately
--------------------END3----------------------
-
 2)
 
 (id) -------- NAME
@@ -62,6 +46,18 @@ Resale Price Calculation
 - Age & Condition Validation
 
 ----------------END2---------------
+
+3) (id) -------- NAME
+2632016 | MUBTASIM BORHAN BONDHAN | Student 3
+   
+--------- FEATURES ----------------
+Member 3 – Search, Price & Reports
+- Search Book by ID (searchByID, searchIDMenu)
+- Search Book by Title (searchByTitle)
+- Condition Factor (getConditionFactor)
+- Resale Price Calculation (computeResalePrice)
+- Stock Value Report (stockReport)
+-----------------END3----------------------
 
 4)
 
