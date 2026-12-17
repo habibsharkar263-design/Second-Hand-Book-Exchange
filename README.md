@@ -49,19 +49,19 @@ Resale Price Calculation
 - Main responsibility: Calculating the Resale Price accurately
 -------------------END3----------------------
 
-3)
+2)
 
 (id) -------- NAME
-2632316 | Abdul Aziz Al Akib | 
+2632316 | Abdul Aziz Al Akib | Student 2
 -------- FEATURES ----------------
-Book Display & Testing
+     Book Management
 
-- "displayBook()" function
-- "showCondition()" function
-- Book Information display
-- Sold/Unsold status display
-- Testing the complete program output
-- Finding incorrect outputs and integration problems
+- Add New Book
+- Book Information Input
+- Display Book Information
+- Age & Condition Validation
+
+----------------END2---------------
 
 4)
 
