@@ -64,15 +64,10 @@ Member 3 – Search, Price & Reports
 (id) -------- NAME
 2632474 | Kazi Rejuyan Ahammed | student 4
 -------- FEATURES ----------------
-Book Input 
-
-
-- inputBook() function
-- Book Code input
-- Original Price input
-- Age input 
-- condition Grade input
-- input validation 
-- bookEntered and sold update
+File Handling 
+- Save Data to File
+- Load Data from file 
+- fopen(),fscanf(),fprintf(),fclose()
+- Data persistence
 
 ---------------- END4 ----------------
