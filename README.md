@@ -47,11 +47,17 @@ Menu Choice Control
 
 ----------------END2---------------
 
-(id) -------- NAME 2632016 | MUBTASIM BORHAN BONDHAN | Student 3
--------- FEATURES ---------------- Member 3 
-– Search, Price & Reports 
+3)
+ (id) -------- NAME
+2632016 | MUBTASIM BORHAN BONDHAN | Student 3
+-------- FEATURES ----------------
+  Member 3 – Search, Price & Reports
+Search Book by ID
+Search Book by Title
+Condition Factor
+Resale Price Calculation
+Stock Value Report
 -----------------END3----------------------
-
 4)
 
 (id) -------- NAME
