@@ -47,16 +47,9 @@ Menu Choice Control
 
 ----------------END2---------------
 
-3) (id) -------- NAME
-2632016 | MUBTASIM BORHAN BONDHAN | Student 3
-   
---------- FEATURES ----------------
-Member 3 – Search, Price & Reports
-- Search Book by ID (searchByID, searchIDMenu)
-- Search Book by Title (searchByTitle)
-- Condition Factor (getConditionFactor)
-- Resale Price Calculation (computeResalePrice)
-- Stock Value Report (stockReport)
+(id) -------- NAME 2632016 | MUBTASIM BORHAN BONDHAN | Student 3
+-------- FEATURES ---------------- Member 3 
+– Search, Price & Reports 
 -----------------END3----------------------
 
 4)
